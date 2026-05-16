@@ -1,0 +1,50 @@
+.hidden {
+  display: none;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.search-box {
+  margin: 20px 0;
+}
+
+input, button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+#weatherIcon {
+  width: 80px;
+  height: 80px;
+}
+#recentSearches {
+  margin-top: 20px;
+  text-align: left;
+}
+
+#recentList button {
+  margin: 5px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #e0e7ff;
+  cursor: pointer;
+}
+
+#recentList button:hover {
+  background: #c7d2fe;
+}
